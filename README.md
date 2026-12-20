@@ -4,7 +4,9 @@ Three jobs arrive with priorities **0, 0, 2**. Which one should run?
 
 A deliberately flawed specification picked **job 1**. It passed the same five example assertions as the correct specification. An independent mathematical reading rejected it. Aether found those three numbers without being given a test case and proved why **job 0** was eligible.
 
-This repository contains the proof replay for one small Aether version-control experiment. It runs locally on saved source files. You can reproduce the mathematical result without a Codex account, an Aether installation or a database.
+[Project Aether](https://github.com/hehamalainen/project-aether) explores version control for teams of coding agents. Agents propose changes and Aether decides which ones to accept. Here we asked whether Aether could catch a mistake in the specification before an agent wrote the code.
+
+This repository replays the proof checks locally on saved source files. You can reproduce the mathematical result without a Codex account, an Aether installation or a database.
 
 ## Where Anthropic’s Rattle and AnTT came in
 
