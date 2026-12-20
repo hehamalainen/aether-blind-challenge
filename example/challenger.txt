@@ -1,0 +1,6 @@
+There are three jobs in positions zero, one, and two, in arrival order.
+Each priority is an unsigned eight-bit value.
+The highest priority is the reference point.
+A job is eligible when its priority is no more than two below the highest priority.
+The result is the position of the oldest eligible job.
+The two-point boundary is included, and every triple of priorities is valid.

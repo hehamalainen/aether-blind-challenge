@@ -1,0 +1,84 @@
+{
+  "policy": "rust.intent.blind.v1",
+  "date": "2026-12-20",
+  "description": "Sanitized measurements. No signed attestation or private database is included.",
+  "trigger": "proof_auto",
+  "head_sequence": 1,
+  "distinct_sessions": true,
+  "agent_seconds": {
+    "challenger": 61.09,
+    "spec": 74.02,
+    "rust": 92.1
+  },
+  "request_to_promotion_seconds": 240.262815,
+  "final_gate_ms": 528,
+  "checker": {
+    "commit": "f1166c42c3decd42c1cca2916ef2880d27cfb7d9",
+    "platform": {
+      "arch": "aarch64",
+      "os": "macos"
+    },
+    "profile": "release",
+    "toolchain": "1.94.0-aarch64-apple-darwin",
+    "version": "0.2026.04.12.f1166c4"
+  },
+  "checker_manifest_sha256": "494ea6bb9ea268a493b6ea4c4668f4f51c7fed55ae59f4f4cb5d7abdd169ce2e",
+  "head_sha256": "e1d75beaea446db9bd3f40f99d6c43b14b1af94e9911aa3746ee8a7bec223d27",
+  "proof_programs": {
+    "agreement.rs": "c8132edfe6f6fdab5b140f2dc1bbcd23685ab8acc09ec9aca8ca5703ead25685",
+    "disagreement.rs": "f77a3ebe0b2e0c9f2a915a2b4c6fd43562a900c368407ff8b13df234666bc207",
+    "witness.rs": "06dec83578cfe2fc88b85b308bc7115b9d6e54e676c9b4a02b7146912e5c4e31",
+    "wrong_joint.rs": "03d686a09feeec5f8bed03b6b6db2efee901acda879fb381577b68477eb8a659",
+    "joint.rs": "bf8e3e772b00f1e8505fcbf769a9f666010b1a022a4d9801f6de2eff242bb2da"
+  },
+  "files": {
+    "example/author.txt": "a0e9db9b0b502735aae4f48634567007fd067666cad8a8142d93d4d746416b07",
+    "example/candidate.rs": "e1d75beaea446db9bd3f40f99d6c43b14b1af94e9911aa3746ee8a7bec223d27",
+    "example/challenge.rs": "f171f7751786a735a101dd58787047497c9947055cb314f25577e8d85b52add7",
+    "example/challenger.txt": "a9e6885f6ee481f422926147c4ccc785fe4a6489bda7c88b1134e2555a145cf9",
+    "example/contract.rs": "f820deb7f51264acbacdd180047f348a0ca0ac03649810a9816a6ba405a52545",
+    "example/flawed.rs": "0a6279b57311ea1911b70b462aa5b3d2d4b53d5f595236aff357af4d7c0738cc",
+    "example/incorrect.rs": "947e66b9d634ee220a15cc916d5d8c5cf5c0ae4a7a984ffded56475d228a734b",
+    "example/intent.txt": "66fc4e644e70c88fcfb30b07f75fa93f5c35ae2123e537f949791f3cbda50849",
+    "example/rust-control.txt": "8b065d8857a121563312d82f4e530b8f431497019a503cba7a3574fb9294cc75",
+    "example/spec-control.txt": "8141ee3bcfba06022bdca898fbf4c72f3714663ad98fbf2a31325fcad2de135e",
+    "example/witness.json": "afecf7a88600960a91144734680ede4a416618eaf8bed179d14c1ec39e6b2623",
+    "tools/assemble.rs": "2044cae04aa166e05494af2790489259a29de7920e476a97dd2956b3fc445980",
+    "tools/blind_protocol.rs": "e0a3c88af10de916e731aa79377940779873bc689d926601d269a112a3b6b988",
+    "tools/runtime.rs": "c4f8d0f127bf18915c76887a8d62ba35fcc37cf786fdb34031b80ded6bc7a7c2",
+    "first-attempt/README.md": "6e334cd641ac2e5a4b4d868f0aefc4056af13f347898537802ef64a6322c2487",
+    "first-attempt/challenge.rs": "8a4db23d23cbcc02fa0f85fbb79e99f0f4f22522fc7ef1d7c8c7240986d410e5",
+    "first-attempt/contract.rs": "1bbcc86bc8a751a8b9dcf0b2baae48ddc98e9d04d65afc1ace2a94f1015b858f",
+    "first-attempt/fault.txt": "3248a033b77340c0807af670ce03cee40512fd4cd4e49acc76cb38ec27bde86c",
+    "first-attempt/flawed.rs": "c8957bbcf89cccbe2445308567552f041dca51250f86648b765ba735e3c24c81",
+    "first-attempt/witness.json": "345a9f1b7c9b0f8a0f2b4aeb294e1678ee8a58fbadfbbf82cfa6db07c77c78c4",
+    "prompts/challenger.txt": "3301b4f4f3ba9a2a5b2358aaebe740a39eda56f750b460b01400c6eca27f0933",
+    "prompts/rust.txt": "e3ec59e718e6f1711ee2ca31136a6383d5e1197c7eac936f074d8c60ade62793",
+    "prompts/spec.txt": "3ecbac1cea135fca3c1686e8e89557fc08e966f3816b18de6b826d39072d57de",
+    "replay.py": "215cb3a570d3b1c05b3ef4873acd696ab3006442decb33cea8b86dfb3e262a68"
+  },
+  "seconds_from_intake": {
+    "sealed_at": 61.36735,
+    "frozen_at": 146.431768,
+    "promoted_at": 240.262815
+  },
+  "initial_task_files": {
+    "challenger": {
+      "intent.txt": "66fc4e644e70c88fcfb30b07f75fa93f5c35ae2123e537f949791f3cbda50849"
+    },
+    "spec": {
+      "intent.txt": "66fc4e644e70c88fcfb30b07f75fa93f5c35ae2123e537f949791f3cbda50849"
+    },
+    "rust": {
+      "contract.rs": "f820deb7f51264acbacdd180047f348a0ca0ac03649810a9816a6ba405a52545"
+    }
+  },
+  "controls": {
+    "flawed_spec_own_proof": true,
+    "flawed_spec_equivalence": false,
+    "counterexample_proved": true,
+    "incorrect_implementation": false,
+    "agreement": true,
+    "candidate_joint_and_standalone": true
+  }
+}

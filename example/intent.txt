@@ -1,0 +1,1 @@
+Three jobs are waiting in arrival order. Each has a priority from 0 to 255. Run the oldest job whose priority is within two points of the highest priority, including exactly two points below. Return its position, counting from zero.

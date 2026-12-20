@@ -1,0 +1,2 @@
+There are three jobs in arrival order, with priorities represented by u8 values.
+First find the highest priority. A job qualifies when its priority is at most two points below that highest value, including exactly two points below it. Return the zero-based position of the oldest qualifying job.

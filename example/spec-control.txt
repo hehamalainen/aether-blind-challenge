@@ -1,0 +1,1 @@
+The flawed model gives the first job a one-point window instead of the required two-point window. The second and third checks remain based on the correct two-point rule.
