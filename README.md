@@ -6,6 +6,14 @@ A deliberately flawed specification picked **job 1**. It passed the same five ex
 
 This repository contains the proof replay for one small Aether version-control experiment. It runs locally on saved source files. You can reproduce the mathematical result without a Codex account, an Aether installation or a database.
 
+## Where Anthropic’s Rattle and AnTT came in
+
+We started by porting two Aether history comparisons to [Anthropic’s Rattle](https://github.com/anthropics/rattle). Its proof assistant, [AnTT](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md), helped us check which edits two versions share. That raised a question for the next experiment. **Who checks that the specification says what we meant?**
+
+We published our [Apple Silicon fork](https://github.com/hehamalainen/antt-macos) so others can run both AnTT proof checkers and use the cache on a Mac. The fast checker already worked here. We adapted the second checker and the cache. Rattle’s compiler still targets x86-64 Linux.
+
+The three-agent experiment below uses [Verus](https://github.com/verus-lang/verus) to prove that the two specifications agree and the Rust implementation satisfies them. You can run this replay without installing Rattle or AnTT.
+
 ## What the live run did
 
 | Check | Result |
